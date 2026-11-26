@@ -1,0 +1,12 @@
+[package]
+name = "ruby-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+ruby-storage = { path = "../ruby-storage" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+unicode-segmentation.workspace = true

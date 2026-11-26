@@ -1,0 +1,30 @@
+[package]
+name = "ruby-tauri-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "ruby_tauri_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = { workspace = true, features = [] }
+
+[dependencies]
+anyhow.workspace = true
+futures-util.workspace = true
+reqwest.workspace = true
+ruby-core = { path = "../../../crates/ruby-core" }
+ruby-decision = { path = "../../../crates/ruby-decision" }
+ruby-storage = { path = "../../../crates/ruby-storage" }
+ruby-translate = { path = "../../../crates/ruby-translate" }
+serde.workspace = true
+serde_json.workspace = true
+tauri.workspace = true
+tauri-plugin-dialog.workspace = true
+tauri-plugin-fs.workspace = true
+tokio.workspace = true

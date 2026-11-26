@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var cs = localStorage.getItem("color-scheme");
+        if (cs === "light" || cs === "dark") {
+          document.querySelector('meta[name="color-scheme"]').content = cs;
+        }
+        var rt = localStorage.getItem("reader-theme");
+        if (rt === "sepia") {
+          document.documentElement.dataset.theme = "sepia";
+        }
+      } catch (e) {}
+    </script>
+    <title>Ruby Translation</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

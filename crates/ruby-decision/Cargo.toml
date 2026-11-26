@@ -1,0 +1,13 @@
+[package]
+name = "ruby-decision"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+ort.workspace = true
+ruby-core = { path = "../ruby-core" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokenizers.workspace = true
